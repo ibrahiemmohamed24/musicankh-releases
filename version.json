@@ -1,9 +1,9 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.2",
-    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.2/Musicankh.apk",
-    "sha256":  "75dcf3f69e94bdccd757f5d1be2a1b4c4183815bb9faf476c06f98977a298477",
-    "sizeBytes":  69675393,
-    "notes":  "إضافة نظام التحديث التلقائي المباشر من GitHub Releases مع تحقق SHA-256، وأزرار التحكم على شاشة القفل وشريط الإشعارات، وتحسينات الأمان.",
+    "versionCode":  4,
+    "versionName":  "1.0.3",
+    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.3/Musicankh.apk",
+    "sha256":  "10ecd42d9828fe786403d38383bc2f4d042e1f591891ca2901fc04ff6babce3a",
+    "sizeBytes":  69688613,
+    "notes":  "دعم مشاركة وتحميل الفيديوهات والصوتيات من أي منصة (فيسبوك، X/تويتر، إنستجرام، تيك توك، ريديت، فيميو، ساوندكلاود، يوتيوب وأكثر) عبر مشاركة الرابط أو لصقه مباشرة.",
     "mandatory":  false
 }

@@ -1,9 +1,9 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.0.4",
-    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.4/Musicankh.apk",
-    "sha256":  "43b3a7a4dc40d9d2be6992a69930126a91989c38f4fd4c5e4eb149c88a87f382",
-    "sizeBytes":  69693129,
-    "notes":  "إصلاح تعليق زر الإيقاف/التشغيل في شريط الإشعارات، وحفظ آخر أغنية والمكان اللي وقفت عنده مع بطاقة (كمّل من حيث وقفت)، وفتح التطبيق مباشرة على المكتبة للوصول للموسيقى بضغطة واحدة.",
+    "versionCode":  6,
+    "versionName":  "1.0.5",
+    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.5/Musicankh.apk",
+    "sha256":  "32dd01d12abaabaa0d65157a0f7cdcb83598910ade91cb6da3e0773efa5e2da3",
+    "sizeBytes":  69693629,
+    "notes":  "إخفاء شريط «تزامن مع الموسيقى» تلقائياً بعد 4 ثوانٍ لما تكون كل الملفات متزامنة بالفعل (ويفضل ظاهر بس لو فيه ملفات محتاجة مزامنة).",
     "mandatory":  false
 }

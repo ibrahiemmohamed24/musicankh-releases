@@ -1,9 +1,9 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.6",
-    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.6/Musicankh.apk",
-    "sha256":  "69e5ffbdef8c3cc7f4bcc03b0d63a845cff6896e1e7a7832782f3f9e41677ee6",
-    "sizeBytes":  69699373,
-    "notes":  "تحديث التصميم بلمسة جلاسي هادئة وراقية: شريط تنقل عائم زجاجي، مشغّل مصغّر زجاجي مدخّن، كروت وبطاقات وإشعار تزامن زجاجية، مع خلفية محيطية ناعمة بالبرتقالي والأخضر.",
+    "versionCode":  8,
+    "versionName":  "1.1.0",
+    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.1.0/Musicankh.apk",
+    "sha256":  "ff11eb83029d9c03ba8aaf3187affa8085e9687ca21d387df033a9104fe62961",
+    "sizeBytes":  20216825,
+    "notes":  "تصغير حجم التطبيق من 66.5 MB إلى 19.3 MB فقط (أسرع 3.5× في كل تحديث قادم!) عبر فصل FFmpeg وPython ليُحمَّلا مرة واحدة فقط، بدون إعادة تحميل للمستخدمين الحاليين، مع عرض السرعة والميجابايت في نافذة التحديث.",
     "mandatory":  false
 }

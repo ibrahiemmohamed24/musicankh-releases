@@ -1,9 +1,9 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.5",
-    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.5/Musicankh.apk",
-    "sha256":  "32dd01d12abaabaa0d65157a0f7cdcb83598910ade91cb6da3e0773efa5e2da3",
-    "sizeBytes":  69693629,
-    "notes":  "إخفاء شريط «تزامن مع الموسيقى» تلقائياً بعد 4 ثوانٍ لما تكون كل الملفات متزامنة بالفعل (ويفضل ظاهر بس لو فيه ملفات محتاجة مزامنة).",
+    "versionCode":  7,
+    "versionName":  "1.0.6",
+    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.0.6/Musicankh.apk",
+    "sha256":  "69e5ffbdef8c3cc7f4bcc03b0d63a845cff6896e1e7a7832782f3f9e41677ee6",
+    "sizeBytes":  69699373,
+    "notes":  "تحديث التصميم بلمسة جلاسي هادئة وراقية: شريط تنقل عائم زجاجي، مشغّل مصغّر زجاجي مدخّن، كروت وبطاقات وإشعار تزامن زجاجية، مع خلفية محيطية ناعمة بالبرتقالي والأخضر.",
     "mandatory":  false
 }

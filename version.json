@@ -1,9 +1,9 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.1.0",
-    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.1.0/Musicankh.apk",
-    "sha256":  "ff11eb83029d9c03ba8aaf3187affa8085e9687ca21d387df033a9104fe62961",
-    "sizeBytes":  20216825,
-    "notes":  "تصغير حجم التطبيق من 66.5 MB إلى 19.3 MB فقط (أسرع 3.5× في كل تحديث قادم!) عبر فصل FFmpeg وPython ليُحمَّلا مرة واحدة فقط، بدون إعادة تحميل للمستخدمين الحاليين، مع عرض السرعة والميجابايت في نافذة التحديث.",
+    "versionCode":  9,
+    "versionName":  "1.1.1",
+    "downloadUrl":  "https://github.com/ibrahiemmohamed24/musicankh-releases/releases/download/v1.1.1/Musicankh.apk",
+    "sha256":  "5aae2258dfa31f91af0b49b5deb63759f5da383e081e5e7ed2076d74fa6449b9",
+    "sizeBytes":  20217529,
+    "notes":  "إصلاح السبب الجذري لتعليق زر الإيقاف/التشغيل في شريط الإشعارات (إزالة تضارب AudioSession مع just_audio) + استكمال الموسيقى تلقائياً بعد انتهاء المكالمات الهاتفية + إيقاف عند فصل السماعات وخفض الصوت مع الإشعارات.",
     "mandatory":  false
 }
